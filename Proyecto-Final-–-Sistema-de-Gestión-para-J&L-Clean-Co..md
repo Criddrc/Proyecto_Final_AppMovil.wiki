@@ -2,11 +2,11 @@
 
 La empresa J&L Clean Co., dedicada a la producción y comercialización de productos de aseo, enfrenta dificultades en la gestión manual de pedidos, control de inventario y seguimiento de clientes. El uso de registros en papel o herramientas básicas genera errores en la información, demoras en la atención al cliente y falta de control sobre el flujo de ventas. Se requiere una solución tecnológica que optimice los procesos de comercialización, facilite la administración de productos y mejore la eficiencia operativa de la empresa.
 
-## **Objetivo General**
+## **Objetivos del Proyecto**
 
 Desarrollar un sistema de gestión web que optimice el proceso de comercialización de productos de aseo en la empresa J&L Clean Co., permitiendo un control eficiente de inventarios, pedidos y clientes.
 
-## **Objetivos Específicos**
+### **Objetivos Específicos**
 
 1. Analizar los procesos actuales de comercialización y gestión de inventarios en la empresa.
 2. Diseñar la arquitectura del sistema utilizando tecnologías web modernas y escalables.
@@ -57,4 +57,9 @@ HU12 | Administrador | Agregar y editar productos | Mantener actualizado el cat�
 HU13 | Administrador | Ver los pedidos realizados | Llevar control de las ventas desde la app.
 HU14 | Administrador | Actualizar el estado de los pedidos | Informar a los usuarios sobre el progreso de su compra.
 HU15 | Usuario | Recibir alertas si un producto no está disponible | Evitar comprar artículos fuera de stock.
+
+## Mockups
+<img width="477" height="774" alt="inicio" src="https://github.com/user-attachments/assets/f1a42f96-053f-4104-9eb7-98b3eeee1e64" />
+<img width="482" height="776" alt="carrito" src="https://github.com/user-attachments/assets/18431355-fb44-42d8-a430-48304e536e00" />
+
 
