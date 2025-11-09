@@ -17,13 +17,44 @@ Desarrollar un sistema de gestión web que optimice el proceso de comercializaci
 
 Nº | Requerimiento Funcional | Descripción
 -- | -- | --
-RF01 | Registro de usuarios | Permitir registrar nuevos usuarios con roles definidos (administrador, vendedor, cliente).
-RF02 | Inicio de sesión | Permitir el acceso al sistema mediante autenticación segura.
-RF03 | Gestión de productos | Crear, editar, eliminar y visualizar productos del inventario.
-RF04 | Control de inventario | Actualizar automáticamente las existencias según las ventas o entradas de productos.
-RF05 | Registro de pedidos | Registrar pedidos realizados por los clientes, incluyendo detalles de productos y cantidades.
-RF06 | Gestión de clientes | Registrar y consultar información de los clientes.
-RF07 | Generación de reportes | Permitir generar reportes de ventas e inventarios.
-RF08 | Búsqueda y filtrado | Facilitar la búsqueda de productos y clientes por nombre, categoría o estado.
-RF09 | Panel administrativo | Ofrecer un panel central para supervisar las operaciones del sistema.
-RF10 | Notificaciones de estado | Mostrar alertas sobre inventarios bajos o pedidos pendientes.
+RF01 | Registro de usuarios | Permitir que nuevos usuarios se registren ingresando nombre, correo y contraseña.
+RF02 | Inicio de sesión | Permitir que los usuarios inicien sesión de forma segura.
+RF03 | Visualización de productos | Mostrar el catálogo de productos con imagen, nombre y precio.
+RF04 | Búsqueda de productos | Permitir buscar productos por nombre o categoría.
+RF05 | Agregar productos al carrito | Permitir que el usuario seleccione productos y los agregue a su carrito.
+RF06 | Realizar pedido | Permitir que el usuario confirme su pedido desde el carrito.
+RF07 | Historial de pedidos | Mostrar al usuario una lista con sus pedidos anteriores.
+RF08 | Notificaciones | Enviar alertas sobre pedidos confirmados o entregados.
+RF09 | Perfil de usuario | Permitir ver y editar la información personal del usuario.
+RF10 | Cierre de sesión | Permitir cerrar sesión de forma segura desde el menú principal.
+
+## **Requerimientos No Funcionales**
+
+Nº | Requerimiento No Funcional | Descripción
+-- | -- | --
+RNF01 | Rendimiento | La app debe funcionar de manera fluida y cargar las pantallas en menos de 2 segundos.
+RNF02 | Usabilidad | La interfaz debe ser clara, con botones grandes y navegación sencilla.
+RNF03 | Compatibilidad | La app debe funcionar en dispositivos Android y iOS.
+RNF04 | Seguridad | Los datos del usuario deben protegerse mediante autenticación y cifrado.
+RNF05 | Disponibilidad | La aplicación debe estar disponible para uso las 24 horas, siempre que haya conexión a internet.
+
+## **Historias de Usuarios**
+
+Nº | Como | Quiero | Para
+-- | -- | -- | --
+HU01 | Usuario nuevo | Registrarme con mi nombre, correo y contraseña | Crear mi cuenta y acceder a la aplicación.
+HU02 | Usuario registrado | Iniciar sesión fácilmente | Entrar a mi cuenta de forma segura.
+HU03 | Usuario | Ver los productos disponibles | Conocer el catálogo antes de hacer una compra.
+HU04 | Usuario | Buscar productos por nombre o categoría | Encontrar rápidamente lo que necesito.
+HU05 | Usuario | Agregar productos al carrito | Guardar los productos que deseo comprar.
+HU06 | Usuario | Revisar mi carrito de compras | Ver los productos seleccionados antes de hacer el pedido.
+HU07 | Usuario | Confirmar mi pedido | Finalizar mi compra de forma rápida y segura.
+HU08 | Usuario | Recibir notificaciones | Saber cuándo mi pedido fue confirmado o entregado.
+HU09 | Usuario | Consultar mi historial de pedidos | Revisar las compras que he realizado.
+HU10 | Usuario | Ver y editar mi perfil | Mantener mi información personal actualizada.
+HU11 | Usuario | Cerrar sesión | Salir de la app de forma segura.
+HU12 | Administrador | Agregar y editar productos | Mantener actualizado el catálogo disponible en la app.
+HU13 | Administrador | Ver los pedidos realizados | Llevar control de las ventas desde la app.
+HU14 | Administrador | Actualizar el estado de los pedidos | Informar a los usuarios sobre el progreso de su compra.
+HU15 | Usuario | Recibir alertas si un producto no está disponible | Evitar comprar artículos fuera de stock.
+
