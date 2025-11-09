@@ -61,6 +61,9 @@ HU15 | Usuario | Recibir alertas si un producto no está disponible | Evitar com
 
 ## Mockups
 
+[Mockups con Transiciones](https://system-pop-51643661.figma.site)
+
+
 <img width="274" height="574" alt="registro" src="https://github.com/user-attachments/assets/77edd356-d3b1-4d78-a9fe-39a7a9ed7fb0" />
 <img width="274" height="574" alt="iniciosesión" src="https://github.com/user-attachments/assets/5e91e92f-c9b1-4020-9a70-ceefcaad9880" />
 <img width="274" height="574" alt="inicio" src="https://github.com/user-attachments/assets/f1a42f96-053f-4104-9eb7-98b3eeee1e64" />
