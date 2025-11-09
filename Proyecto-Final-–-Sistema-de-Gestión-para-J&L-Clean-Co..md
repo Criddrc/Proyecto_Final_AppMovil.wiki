@@ -4,6 +4,7 @@ La empresa J&L Clean Co., dedicada a la producción y comercialización de produ
 
 ## **Objetivos del Proyecto**
 
+### **Objetivo General**
 Desarrollar un sistema de gestión web que optimice el proceso de comercialización de productos de aseo en la empresa J&L Clean Co., permitiendo un control eficiente de inventarios, pedidos y clientes.
 
 ### **Objetivos Específicos**
@@ -60,10 +61,12 @@ HU15 | Usuario | Recibir alertas si un producto no está disponible | Evitar com
 
 ## Mockups
 <img width="274" height="574" alt="inicio" src="https://github.com/user-attachments/assets/f1a42f96-053f-4104-9eb7-98b3eeee1e64" />
-<img width="274" height="574" alt="carrito" src="https://github.com/user-attachments/assets/18431355-fb44-42d8-a430-48304e536e00" />
-<img width="274" height="574" alt="iniciosesión" src="https://github.com/user-attachments/assets/5e91e92f-c9b1-4020-9a70-ceefcaad9880" />
-<img width="274" height="574" alt="panelAdmi" src="https://github.com/user-attachments/assets/aceac6a1-ce5d-4a0a-a155-cb1683b381fe" />
-<img width="274" height="574" alt="producto" src="https://github.com/user-attachments/assets/bcbbbf4d-741c-48ef-b658-f5c84c80fa05" />
 <img width="274" height="574" alt="registro" src="https://github.com/user-attachments/assets/77edd356-d3b1-4d78-a9fe-39a7a9ed7fb0" />
+<img width="274" height="574" alt="iniciosesión" src="https://github.com/user-attachments/assets/5e91e92f-c9b1-4020-9a70-ceefcaad9880" />
+<img width="274" height="574" alt="producto" src="https://github.com/user-attachments/assets/bcbbbf4d-741c-48ef-b658-f5c84c80fa05" />
+<img width="274" height="574" alt="carrito" src="https://github.com/user-attachments/assets/18431355-fb44-42d8-a430-48304e536e00" />
+<img width="274" height="574" alt="panelAdmi" src="https://github.com/user-attachments/assets/aceac6a1-ce5d-4a0a-a155-cb1683b381fe" />
+
+
 
 
