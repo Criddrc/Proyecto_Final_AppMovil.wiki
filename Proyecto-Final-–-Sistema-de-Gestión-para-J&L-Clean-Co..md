@@ -71,6 +71,15 @@ HU15 | Usuario | Recibir alertas si un producto no está disponible | Evitar com
 <img width="274" height="574" alt="carrito" src="https://github.com/user-attachments/assets/18431355-fb44-42d8-a430-48304e536e00" />
 <img width="274" height="574" alt="panelAdmi" src="https://github.com/user-attachments/assets/aceac6a1-ce5d-4a0a-a155-cb1683b381fe" />
 
+## Diagrama Entidad-Relación
 
+<img width="921" height="614" alt="image" src="https://github.com/user-attachments/assets/bc11dcc8-469a-45cf-b896-9c1620f41f7d" />
 
+## Diagrama de casos de uso 
+
+<img width="1069" height="750" alt="image" src="https://github.com/user-attachments/assets/9fc39f6b-c271-47f6-9ad9-daff4653f4a9" />
+
+## Diagrama de Clases UML
+
+<img width="561" height="661" alt="image" src="https://github.com/user-attachments/assets/5b74a8bd-0a13-45c7-ac1e-9a6117312236" />
 
